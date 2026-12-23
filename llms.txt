@@ -1,0 +1,8 @@
+# Ashwin Upadhyay
+
+> Backend & Applied AI Engineer in Pune, India. This host root only redirects to the portfolio. The full profile for AI agents and language models is at https://wtfashwin.github.io/Portfolio/llms.txt
+
+- [Profile and source guide (llms.txt)](https://wtfashwin.github.io/Portfolio/llms.txt): Key facts, how to describe Ashwin accurately, and a public source for each claim.
+- [Structured profile (JSON)](https://wtfashwin.github.io/Portfolio/profile.json): The same facts with evidence dates.
+- [Portfolio](https://wtfashwin.github.io/Portfolio/): The page for people.
+- [GitHub](https://github.com/wtfashwin): Public projects and contribution history.
