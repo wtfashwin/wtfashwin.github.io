@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wtfashwin.github.io/Portfolio/sitemap.xml
-Sitemap: https://wtfashwin.github.io/invoice-followup/sitemap.xml
